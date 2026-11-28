@@ -21,7 +21,7 @@
 
 ### 👋 About me
 
-**Full-Stack Software Engineer.** 5+ years building business software: **50+ projects since 2020** (18 for UK businesses in law, care, property, recruitment, education, construction and hospitality), plus **6 open-source projects**.
+**Full-Stack Software Engineer.** 5+ years building business software: **90+ projects since 2020** (29 for UK businesses in law, care, property, recruitment, education, construction and hospitality), plus **4 open-source projects**.
 
 - 👥 At **SETS Tech** I lead a team of 5 developers plus freelancers: I design the architecture and data model, plan the work and build the core of each system.
 - 🚀 I took **StaffDock** and **RightUni** from spec to live production (multi-tenant SaaS, Next.js, NestJS, PostgreSQL).
@@ -124,37 +124,9 @@ Client document portal for firms that chase clients for paperwork: one secure li
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-
-#### [💬 Frontdesk](https://github.com/ToukirOfficial/frontdesk)
-
-Receptionist chat for small business websites. It answers only from the business's own knowledge and hands over to a person when unsure. Bring your own key.
-
-- **No cross-tenant retrieval.** Vector search (pgvector) is filtered by workspace, so one business can never retrieve another's data.
-- **Real-time.** Replies stream over WebSockets, and staff can take over a live conversation.
-
-✅ **156 tests** · `NestJS` `Next.js` `PostgreSQL` `pgvector` `Socket.IO` `Redis`
-
-**[Live demo](https://frontdesk.toukirahmedrony.com)**
-
-</td>
-<td width="50%" valign="top">
-
-#### [🔎 uk-sponsors](https://github.com/ToukirOfficial/uk-sponsors)
-
-Command-line tool for job seekers to search the UK Home Office register of licensed visa sponsors by name, city, route and industry.
-
-- **Streams, never loads.** The full GOV.UK register is downloaded and parsed as a stream, and the new index is swapped in only after it passes checks.
-- **Fails clearly when the source changes.** Every load checks the CSV columns and names any that GOV.UK renamed or removed.
-
-✅ **137 tests**, on Linux, macOS and Windows · `TypeScript` `Node.js` `Commander` `Vitest`
-
-**[Read more](https://toukirahmedrony.com/projects/uk-sponsors)**
-
-</td>
-</tr>
 </table>
+
+Smaller tools on GitHub: [Frontdesk](https://github.com/ToukirOfficial/frontdesk) (AI receptionist chat for small business websites) and [uk-sponsors](https://github.com/ToukirOfficial/uk-sponsors) (CLI to search the UK register of licensed visa sponsors).
 
 ---
 
