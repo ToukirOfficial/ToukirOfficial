@@ -21,7 +21,7 @@
 
 ### 👋 About me
 
-**Full-Stack Software Engineer.** 5+ years building business software: **90+ projects since 2020** (29 for UK businesses in law, care, property, recruitment, education, construction and hospitality), plus **4 open-source projects**.
+**Full-Stack Software Engineer.** 10+ years of commercial experience building business software: **150+ projects since 2014** (29 for UK businesses in law, care, property, recruitment, education, construction and hospitality), plus **4 open-source projects**.
 
 - 👥 At **SETS Tech** I lead a team of 5 developers plus freelancers: I design the architecture and data model, plan the work and build the core of each system.
 - 🚀 I took **StaffDock** and **RightUni** from spec to live production (multi-tenant SaaS, Next.js, NestJS, PostgreSQL).
