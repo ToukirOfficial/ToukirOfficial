@@ -26,7 +26,7 @@
 - 👥 At **SETS Tech** I lead a team of 5 developers plus freelancers: I design the architecture and data model, plan the work and build the core of each system.
 - 🚀 I took **StaffDock** and **RightUni** from spec to live production (multi-tenant SaaS, Next.js, NestJS, PostgreSQL).
 - 🔁 I rebuild client platforms as **TypeScript monorepos**.
-- 🏫 Before TypeScript, I built **10+ school management systems** and several **hospital management systems** in Laravel and PHP for clients in Bangladesh.
+- 🏫 **Smarterdevs LLC, Dhaka (2016–2023):** built and maintained business systems in Laravel and PHP, including hospital systems such as Lab One Hospital, 10+ pharmacy and retail systems and 20+ school management systems.
 - 🎓 **MSc in Artificial Intelligence (Merit)**, University of Essex, used in live products: chatbots, a voice agent, WhatsApp automation.
 
 > Most of my client work lives in private repositories. The projects below are public, so you can read the code.
@@ -48,16 +48,16 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,nextjs,nestjs,react,nodejs,postgres,prisma,redis&perline=8" alt="TypeScript, Next.js, NestJS, React, Node.js, PostgreSQL, Prisma, Redis" />
   <br />
-  <img src="https://skillicons.dev/icons?i=laravel,php,mysql,tailwind,git,githubactions,docker&perline=8" alt="Laravel, PHP, MySQL, Tailwind, Git, GitHub Actions, Docker" />
+  <img src="https://skillicons.dev/icons?i=laravel,php,python,mysql,tailwind,git,githubactions,docker&perline=8" alt="Laravel, PHP, Python, MySQL, Tailwind, Git, GitHub Actions, Docker" />
 </p>
 
 | Area | Tools |
 |---|---|
 | **Frontend** | TypeScript, Next.js, React, Tailwind CSS |
-| **Backend** | NestJS, Node.js, Laravel, PHP, REST APIs, Zod |
+| **Backend** | NestJS, Node.js, Laravel, PHP, Python, REST APIs, Zod |
 | **Data** | PostgreSQL, Prisma, MySQL, Redis, BullMQ |
 | **Quality & delivery** | Vitest, Supertest, GitHub Actions CI, Turborepo, PM2, Docker, Docker Compose |
-| **AI** | OpenAI, Claude and Gemini APIs, chatbots, voice agents, workflow automation |
+| **AI** | OpenAI, Claude and Gemini APIs, chatbots, voice agents, text-to-speech (Kokoro, IndicF5), workflow automation |
 
 ---
 
@@ -138,7 +138,8 @@ Smaller tools on GitHub: [Frontdesk](https://github.com/ToukirOfficial/frontdesk
 | [**RightUni**](https://toukirahmedrony.com/projects/rightuni) | Free study-abroad organiser with an encrypted document vault, live | Next.js · NestJS · PostgreSQL · Prisma |
 | [**Stonebridge Legal Solutions**](https://toukirahmedrony.com/projects/stonebridge-legal) | UK law firm platform: online consultation booking and an AI chatbot | Next.js · NestJS |
 | [**Zerago OS**](https://toukirahmedrony.com/projects/zerago-cleaning) | One system running a UK cleaning company: website, CMS, CRM, cleaner app, customer portal | Laravel |
-| [**Community Careline**](https://toukirahmedrony.com/projects/community-careline) | UK care provider: care assessment requests and job applications | Next.js · NestJS |
+| [**Community Careline**](https://toukirahmedrony.com/projects/community-careline) | UK care provider: care assessment requests and job applications | PHP (live) · Next.js · NestJS platform in progress |
+| [**Mountenna Edu**](https://toukirahmedrony.com/projects/mountenna-edu) | UK study-abroad agency: multi-step applications, private document uploads, counsellor dashboard, live | PHP · MySQL |
 | [**Mem Connects**](https://toukirahmedrony.com/projects/mem-connects) | UK study abroad consultancy: course matching, documents, application tracking | Next.js · NestJS |
 
 <p align="center"><a href="https://toukirahmedrony.com/projects"><b>See all projects on my portfolio →</b></a></p>
