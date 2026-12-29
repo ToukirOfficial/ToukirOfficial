@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.png" width="100%" alt="Toukir Ahmed Rony — Full-Stack Software Engineer" />
+<img src="./banner.png" width="100%" alt="Toukir Ahmed Rony — Full-Stack Software Engineer &amp; Applied AI Engineer" />
 
 <h3>Full-stack engineer building multi-tenant SaaS in TypeScript, NestJS and PostgreSQL.</h3>
 
@@ -21,7 +21,7 @@
 
 ### 👋 About me
 
-**Full-Stack Software Engineer.** 10+ years of commercial experience building business software: **150+ projects since 2014** (29 projects for UK businesses in law, care, property, recruitment, education, construction and hospitality), plus **5 open-source projects**.
+**Full-Stack Software Engineer & Applied AI Engineer.** 10+ years of commercial experience building business software: **150+ projects since 2014** (29 projects for UK businesses in law, care, property, recruitment, education, construction and hospitality), plus **5 open-source projects**.
 
 - 👥 At **SETS Tech** I lead a team of 5 developers plus freelancers: I design the architecture and data model, plan the work and build the core of each system.
 - 🚀 I led the builds of **StaffDock** and **RightUni**, from spec to live production (multi-tenant SaaS, Next.js, NestJS, PostgreSQL).
