@@ -21,10 +21,10 @@
 
 ### 👋 About me
 
-**Full-Stack Software Engineer.** 10+ years of commercial experience building business software: **150+ projects since 2014** (29 for UK businesses in law, care, property, recruitment, education, construction and hospitality), plus **4 open-source projects**.
+**Full-Stack Software Engineer.** 10+ years of commercial experience building business software: **150+ projects since 2014** (29 projects for UK businesses in law, care, property, recruitment, education, construction and hospitality), plus **5 open-source projects**.
 
 - 👥 At **SETS Tech** I lead a team of 5 developers plus freelancers: I design the architecture and data model, plan the work and build the core of each system.
-- 🚀 I took **StaffDock** and **RightUni** from spec to live production (multi-tenant SaaS, Next.js, NestJS, PostgreSQL).
+- 🚀 I led the builds of **StaffDock** and **RightUni**, from spec to live production (multi-tenant SaaS, Next.js, NestJS, PostgreSQL).
 - 🔁 I rebuild client platforms as **TypeScript monorepos**.
 - 🏫 **Smarterdevs LLC, Dhaka (2016–2023):** built and maintained business systems in Laravel and PHP, including hospital systems such as Lab One Hospital, 10+ pharmacy and retail systems and 20+ school management systems.
 - 🎓 **MSc in Artificial Intelligence (Merit)**, University of Essex, used in live products: chatbots, a voice agent, WhatsApp automation.
@@ -124,9 +124,36 @@ Client document portal for firms that chase clients for paperwork: one secure li
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+#### [💬 Frontdesk](https://github.com/ToukirOfficial/frontdesk)
+
+Self-hosted AI receptionist for small business websites: answers visitors from the business's own information, takes enquiries, books appointments and hands over to a person when it isn't sure.
+
+- **Tenant-safe vector search.** Every pgvector query is filtered by workspace, using iterative index scans so the filter doesn't silently drop results.
+- **Live handover over WebSockets.** Staff can take over a chat as it happens. If two people try at once, one conditional database update decides and exactly one wins.
+
+✅ **156 tests** · `NestJS` `Next.js` `PostgreSQL` `pgvector` `Prisma` `BullMQ` `Socket.IO`
+
+**[Live demo](https://frontdesk.toukirahmedrony.com/demo)**
+
+</td>
+</tr>
 </table>
 
-Smaller tools on GitHub: [Frontdesk](https://github.com/ToukirOfficial/frontdesk) (AI receptionist chat for small business websites) and [uk-sponsors](https://github.com/ToukirOfficial/uk-sponsors) (CLI to search the UK register of licensed visa sponsors).
+Smaller tool on GitHub: [uk-sponsors](https://github.com/ToukirOfficial/uk-sponsors) (CLI to search the UK register of licensed visa sponsors).
+
+---
+
+### 🚀 SETS Tech products
+
+I led the builds of both products at SETS Tech.
+
+| Product | What it is | Stack |
+|---|---|---|
+| [**StaffDock**](https://toukirahmedrony.com/projects/staffdock) | UK staff document compliance SaaS, live | Next.js · NestJS · PostgreSQL · Prisma |
+| [**RightUni**](https://toukirahmedrony.com/projects/rightuni) | Free study-abroad organiser with an encrypted document vault, live | Next.js · NestJS · PostgreSQL · Prisma |
 
 ---
 
@@ -134,8 +161,6 @@ Smaller tools on GitHub: [Frontdesk](https://github.com/ToukirOfficial/frontdesk
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**StaffDock**](https://toukirahmedrony.com/projects/staffdock) | UK staff document compliance SaaS, live | Next.js · NestJS · PostgreSQL · Prisma |
-| [**RightUni**](https://toukirahmedrony.com/projects/rightuni) | Free study-abroad organiser with an encrypted document vault, live | Next.js · NestJS · PostgreSQL · Prisma |
 | [**Stonebridge Legal Solutions**](https://toukirahmedrony.com/projects/stonebridge-legal) | UK law firm platform: online consultation booking and an AI chatbot | Next.js · NestJS |
 | [**Zerago OS**](https://toukirahmedrony.com/projects/zerago-cleaning) | One system running a UK cleaning company: website, CMS, CRM, cleaner app, customer portal | Laravel |
 | [**Community Careline**](https://toukirahmedrony.com/projects/community-careline) | UK care provider: care assessment requests and job applications | PHP (live) · Next.js · NestJS platform in progress |
